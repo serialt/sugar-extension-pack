@@ -2,7 +2,7 @@
   "name": "sugar-extension-pack",
   "displayName": "Sugar's Extension Pack",
   "description": "A custom VS Code Extension Pack",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "serialt",
   "engines": {
     "vscode": "^1.70.0"
